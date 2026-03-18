@@ -1,0 +1,14 @@
+{
+  "name": "entity-component-demo",
+  "private": true,
+  "workspaces": [
+    "client",
+    "api",
+    "database"
+  ],
+  "scripts": {
+    "dev": "bun run --filter '@entity-component-demo/client' dev",
+    "build": "bun run --filter '@entity-component-demo/client' build",
+    "preview": "bun run --filter '@entity-component-demo/client' preview"
+  }
+}

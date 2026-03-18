@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build artifacts
+**/dist/
+
+# TypeScript build info
+**/*.tsbuildinfo
+
+# Env files
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+.vscode/*.code-workspace

@@ -1,0 +1,10 @@
+{
+  "name": "@entity-component-demo/api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "echo \"API workspace not implemented yet\"",
+    "build": "echo \"API workspace not implemented yet\""
+  }
+}
